@@ -1,0 +1,27 @@
+AllDesk Proprietary License
+
+Copyright (c) 2026 Gayak Lee.
+All rights reserved.
+
+This software is proprietary. The publisher grants you a limited,
+non-exclusive, non-transferable license to install and use AllDesk for personal
+use or internal business use.
+
+You may not, without prior written permission from the publisher:
+
+- sell, resell, rent, lease, sublicense, or commercially host AllDesk;
+- redistribute AllDesk installers, portable packages, or modified builds;
+- bundle AllDesk with another product or service;
+- remove or alter copyright, publisher, license, or trademark notices;
+- reverse engineer, decompile, or disassemble AllDesk except where applicable
+  law expressly permits it.
+
+The AllDesk name, icon, logo, and official builds may not be used to imply that
+an unofficial copy, modified build, or redistributed package is endorsed by the
+publisher.
+
+AllDesk is provided "as is", without warranty of any kind, express or implied.
+The publisher is not liable for any claim, damages, data loss, business loss, or
+other liability arising from the use of the software.
+
+All rights not expressly granted in this license are reserved by the publisher.
