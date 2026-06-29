@@ -1,5 +1,10 @@
 # AllDesk Changelog
 
+## 0.1.4 - 2026-06-30
+
+- Notes now opens supported text files when they are dragged onto the active
+  Notes tab surface, editor, or notes list.
+
 ## 0.1.3 - 2026-06-22
 
 - Improved Search coverage for wildcard extension queries, exact filenames,
