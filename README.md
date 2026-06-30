@@ -23,6 +23,8 @@ background indexer service.
 - Local notes with draft recovery
 - Folder-based find-in-files
 - Side-by-side text diff
+- Optional `Ctrl+Space`, `Ctrl+Space` hotkey helper for launching/focusing
+  AllDesk
 - English and Korean language resources
 
 ## Installation
@@ -33,6 +35,9 @@ The installer uses:
 
 - Application name: `AllDesk`
 - Publisher: `Gayak Lee`
+
+If the startup hotkey option is enabled during installation, pressing
+`Ctrl+Space` twice quickly launches AllDesk or focuses the running window.
 
 Portable users can extract `AllDesk-Portable-<version>.zip` and run
 `AllDesk.exe` directly.

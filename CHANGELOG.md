@@ -1,5 +1,11 @@
 # AllDesk Changelog
 
+## 0.1.5 - 2026-06-30
+
+- Added a small hotkey helper for launching or focusing AllDesk with
+  `Ctrl+Space`, `Ctrl+Space`.
+- Included the hotkey helper in installer and portable packages.
+
 ## 0.1.4 - 2026-06-30
 
 - Notes now opens supported text files when they are dragged onto the active
